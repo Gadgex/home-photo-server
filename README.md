@@ -164,3 +164,8 @@ Lessons:
 ## Repo hygiene
 
 Never commit: `.env`, `.restic-pass`, `.healthchecks`, `rclone.conf`, LUKS header backups. See `.gitignore` and `.env.example`.
+
+## Docs
+
+- [Restore runbook](docs/RESTORE.md)
+- [Moving the server](docs/MOVING.md)
