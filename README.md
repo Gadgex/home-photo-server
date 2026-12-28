@@ -129,9 +129,11 @@ Lessons:
 
 - No RAID: a single SSD is the only local copy
 - Alerts cover backup failures and missed runs, but not disk health yet (SMART monitoring is a TODO)
-- Offsite drive refresh is manual, so that copy gets staler over time
+- Offsite drive refresh is manual, so that copy gets staler over time. It is also the main protection if the server or its cloud credentials are compromised, so it gets refreshed on each visit home.
 - The cloud copy depends on a family Microsoft 365 plan
-- A second cloud copy (e.g. Backblaze B2) would remove that dependency
+- The server disk is not encrypted, and the restic password, rclone token and DB password sit on it. Accepted tradeoff: full-disk encryption would mean a passphrase at every boot.
+- The server holds the OneDrive credentials, so anyone with access to it could delete the cloud backups. The offline Seagate copy is the protection against that.
+- A second cloud copy (e.g. Backblaze B2, with a restricted key) would remove that dependency and limit what a compromised server can delete
 
 ## Monthly cost
 
