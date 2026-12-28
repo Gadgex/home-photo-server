@@ -145,7 +145,7 @@ Lessons:
 
 ## Security notes
 
-- No ports forwarded; access only through Tailscale
+- No ports forwarded; Immich is bound to the Tailscale interface only (`TS_IP` in `.env`), so it is not reachable from the LAN or the internet
 - SSH keys only, no password login
 - Backups encrypted client-side (restic) and at rest (LUKS2)
 - Secrets live in a password manager and on paper, not in this repo
