@@ -15,3 +15,9 @@ seagate-luks-header*
 
 # Logs
 *.log
+
+# Healthchecks ping URLs
+.healthchecks
+
+# Immich cache
+cache/
